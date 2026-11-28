@@ -1,0 +1,11 @@
+Product,Quantity,Price,Month,Revenue
+Laptop,2,50000,Jan,100000
+Mobile,5,15000,Jan,75000
+Tablet,3,20000,Feb,60000
+Laptop,1,50000,Feb,50000
+Mobile,4,15000,Mar,60000
+Headphones,6,2000,Mar,12000
+Tablet,2,20000,Apr,40000
+Laptop,3,50000,Apr,150000
+Mobile,2,15000,May,30000
+Headphones,5,2000,May,10000
